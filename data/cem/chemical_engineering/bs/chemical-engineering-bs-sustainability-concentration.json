@@ -1,0 +1,1246 @@
+{
+  "id": "chemical-engineering-bs-sustainability-concentration",
+  "institution": "University of North Dakota",
+  "curriculum": "Chemical Engineering",
+  "degreePlan": "Sustainability Concentration",
+  "degreeType": "BS",
+  "systemType": "semester",
+  "cip": "12.3456",
+  "metrics": {
+    "totalCredits": 132,
+    "courseCount": 45,
+    "termCount": 8,
+    "maxCredits": 18,
+    "maxCreditsTerm": 8,
+    "minCredits": 15,
+    "minCreditsTerm": 2,
+    "averageCredits": 16.5,
+    "creditStdDev": 0.8660254037844386,
+    "curricularComplexity": null,
+    "blockingFactor": null,
+    "delayFactor": null
+  },
+  "longestPath": [
+    "4",
+    "9",
+    "12",
+    "17",
+    "25",
+    "30",
+    "36"
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Introduction to Chemical Engineering",
+      "prefix": "CHE",
+      "number": "102",
+      "credits": 2,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "2",
+      "name": "Fundamentals of Chemistry Laboratory",
+      "prefix": "CHEM",
+      "number": "221L",
+      "credits": 1,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "3",
+      "name": "Calculus I",
+      "prefix": "MATH",
+      "number": "165",
+      "credits": 4,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "4",
+      "name": "Fundamentals of Chemistry - Concepts",
+      "prefix": "CHEM",
+      "number": "221",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [
+        "3"
+      ],
+      "strictCorequisites": [
+        "2"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "5",
+      "name": "College Composition I",
+      "prefix": "ENGL",
+      "number": "110",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "6",
+      "name": "Essential Studies: Arts & Humanities I",
+      "prefix": "ES",
+      "number": "AH1",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "7",
+      "name": "Computing Tools for Chemical Engineers",
+      "prefix": "CHE",
+      "number": "103",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [],
+      "corequisites": [
+        "3"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "8",
+      "name": "Inorganic Chemistry I Laboratory",
+      "prefix": "CHEM",
+      "number": "254L",
+      "credits": 1,
+      "term": 2,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "9",
+      "name": "Inorganic Chemistry I",
+      "prefix": "CHEM",
+      "number": "254",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "8"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "10",
+      "name": "Calculus II",
+      "prefix": "MATH",
+      "number": "166",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "11",
+      "name": "University Physics I",
+      "prefix": "PHYS",
+      "number": "251",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "12",
+      "name": "Chemical Engineering Fundamentals",
+      "prefix": "CHE",
+      "number": "201",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "9"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "13",
+      "name": "Composition II: Writing for Public Audiences",
+      "prefix": "ENGL",
+      "number": "130",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "5"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "14",
+      "name": "Learning Leadership",
+      "prefix": "LEAD",
+      "number": "101",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "15",
+      "name": "Calculus III",
+      "prefix": "MATH",
+      "number": "265",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "16",
+      "name": "University Physics II",
+      "prefix": "PHYS",
+      "number": "252",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "10",
+        "11"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "17",
+      "name": "Unit Operations in Chemical Engineering",
+      "prefix": "CHE",
+      "number": "206",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "12"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "18",
+      "name": "Chemical Engineering Laboratory I",
+      "prefix": "CHE",
+      "number": "232",
+      "credits": 2,
+      "term": 4,
+      "prerequisites": [],
+      "corequisites": [
+        "12"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "19",
+      "name": "Engineering Statistics and Design of Experiments",
+      "prefix": "CHE",
+      "number": "315",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [],
+      "corequisites": [
+        "15"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "20",
+      "name": "Survey of Organic Chemistry Laboratory",
+      "prefix": "CHEM",
+      "number": "340L",
+      "credits": 1,
+      "term": 4,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "21",
+      "name": "Survey of Organic Chemistry",
+      "prefix": "CHEM",
+      "number": "340",
+      "credits": 4,
+      "term": 4,
+      "prerequisites": [
+        "8",
+        "9"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "20"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "22",
+      "name": "Elementary Differential Equations",
+      "prefix": "MATH",
+      "number": "266",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "15"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "23",
+      "name": "Introduction to Transport Phenomena",
+      "prefix": "CHE",
+      "number": "301",
+      "credits": 4,
+      "term": 5,
+      "prerequisites": [
+        "12"
+      ],
+      "corequisites": [
+        "22"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "24",
+      "name": "Chemical Engineering Thermodynamics",
+      "prefix": "CHE",
+      "number": "303",
+      "credits": 4,
+      "term": 5,
+      "prerequisites": [
+        "12"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "25",
+      "name": "Chemical Engineering Laboratory II",
+      "prefix": "CHE",
+      "number": "331",
+      "credits": 2,
+      "term": 5,
+      "prerequisites": [
+        "12",
+        "17",
+        "19"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "26",
+      "name": "Fundamentals of Electrical Engineering",
+      "prefix": "ENGR",
+      "number": "206",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "27",
+      "name": "Essential Studies: Arts & Humanities II",
+      "prefix": "ES",
+      "number": "AH2",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "28",
+      "name": "Separations",
+      "prefix": "CHE",
+      "number": "305",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "12",
+        "24"
+      ],
+      "corequisites": [
+        "17"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "29",
+      "name": "Chemical Engineering Reactor Design",
+      "prefix": "CHE",
+      "number": "321",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "12",
+        "17",
+        "22"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "30",
+      "name": "Chemical Engineering Laboratory III",
+      "prefix": "CHE",
+      "number": "332",
+      "credits": 2,
+      "term": 6,
+      "prerequisites": [
+        "25"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "31",
+      "name": "Professional Integrity in Engineering",
+      "prefix": "ENGR",
+      "number": "340",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [],
+      "corequisites": [
+        "13"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "32",
+      "name": "Materials and Corrosion",
+      "prefix": "CHE",
+      "number": "435",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "33",
+      "name": "Fuels Technology",
+      "prefix": "CHE",
+      "number": "503",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "34",
+      "name": "Process Dynamics and Control",
+      "prefix": "CHE",
+      "number": "408",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "17",
+        "28",
+        "29"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "35",
+      "name": "Plant Design I: Process Design and Economics",
+      "prefix": "CHE",
+      "number": "411",
+      "credits": 4,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [
+        "34"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "36",
+      "name": "Chemical Engineering Laboratory IV",
+      "prefix": "CHE",
+      "number": "431",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "28",
+        "30"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "37",
+      "name": "Fundamentals of Physical and Biophysical Chemistry",
+      "prefix": "CHEM",
+      "number": "466",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "3",
+        "11",
+        "21"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "38",
+      "name": "Analytical Chemistry Laboratory",
+      "prefix": "CHEM",
+      "number": "333L",
+      "credits": 1,
+      "term": 7,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "39",
+      "name": "Analytical Chemistry",
+      "prefix": "CHEM",
+      "number": "333",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "38"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "40",
+      "name": "Plant Design II: Process Project Engineering",
+      "prefix": "CHE",
+      "number": "412",
+      "credits": 5,
+      "term": 8,
+      "prerequisites": [
+        "34",
+        "35"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "41",
+      "name": "Chemical Product Design",
+      "prefix": "CHE",
+      "number": "416",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "20",
+        "21",
+        "35"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "42",
+      "name": "Essential Studies: Arts & Humanities III",
+      "prefix": "ES",
+      "number": "AH3",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "43",
+      "name": "Air Emissions: Regulation and Control",
+      "prefix": "CHE",
+      "number": "404",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "44",
+      "name": "Sustainability & Society",
+      "prefix": "ESSP",
+      "number": "160",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "45",
+      "name": "Capstone in Sustainable Energy",
+      "prefix": "CHE",
+      "number": "420",
+      "credits": 1,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    }
+  ]
+}

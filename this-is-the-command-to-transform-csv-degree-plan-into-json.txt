@@ -1,0 +1,1 @@
+node scripts\convert-csv-to-json.mjs "C:\Users\ismail.gargouri\Downloads\Aviation Management BBA - Air Transportation Track - Degree Plan.csv" data\avit\bba\aviation-management-air-transportation-track.json

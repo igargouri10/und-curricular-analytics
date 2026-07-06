@@ -1,0 +1,1394 @@
+{
+  "id": "geological-engineering-bs-geotechnical-engineering-concentration-bs",
+  "institution": "University of North Dakota",
+  "curriculum": "Geology and Geological Engineering",
+  "degreePlan": "Geological Engineering BS - Geotechnical Engineering Concentration",
+  "degreeType": "BS",
+  "systemType": "semester",
+  "cip": "12.3456",
+  "metrics": {
+    "totalCredits": 130,
+    "courseCount": 50,
+    "termCount": 8,
+    "maxCredits": 19,
+    "maxCreditsTerm": 2,
+    "minCredits": 13,
+    "minCreditsTerm": 8,
+    "averageCredits": 16.25,
+    "creditStdDev": 1.984313483298443,
+    "curricularComplexity": null,
+    "blockingFactor": null,
+    "delayFactor": null
+  },
+  "longestPath": [
+    "4",
+    "7",
+    "16",
+    "27",
+    "40"
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Earth Dynamics",
+      "prefix": "GEOE",
+      "number": "203",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "2",
+      "name": "Earth Dynamics Laboratory",
+      "prefix": "GEOE",
+      "number": "203L",
+      "credits": 1,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "1"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "3",
+      "name": "College Composition I",
+      "prefix": "ENGL",
+      "number": "110",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "4",
+      "name": "Calculus I",
+      "prefix": "MATH",
+      "number": "165",
+      "credits": 4,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "5",
+      "name": "General Chemistry I",
+      "prefix": "CHEM",
+      "number": "121",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "6",
+      "name": "General Chemistry I Laboratory",
+      "prefix": "CHEM",
+      "number": "121L",
+      "credits": 1,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [
+        "4"
+      ],
+      "strictCorequisites": [
+        "5"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "7",
+      "name": "Statics",
+      "prefix": "ENGR",
+      "number": "201",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "8",
+      "name": "Fundamentals of Electrical Engineering",
+      "prefix": "ENGR",
+      "number": "206",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "9",
+      "name": "Composition II: Writing for Public Audiences",
+      "prefix": "ENGL",
+      "number": "130",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "10",
+      "name": "Calculus II",
+      "prefix": "MATH",
+      "number": "166",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "11",
+      "name": "University Physics I",
+      "prefix": "PHYS",
+      "number": "251",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "12",
+      "name": "Mineralogy",
+      "prefix": "GEOL",
+      "number": "218",
+      "credits": 2,
+      "term": 2,
+      "prerequisites": [
+        "1",
+        "5"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "13",
+      "name": "General Chemistry II",
+      "prefix": "CHEM",
+      "number": "122",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "5"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "14",
+      "name": "General Chemistry II Laboratory",
+      "prefix": "CHEM",
+      "number": "122L",
+      "credits": 1,
+      "term": 3,
+      "prerequisites": [
+        "5"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "13"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "15",
+      "name": "Applied Geophysics",
+      "prefix": "GEOL",
+      "number": "414",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "1",
+        "4",
+        "11"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "16",
+      "name": "Mechanics of Materials",
+      "prefix": "ENGR",
+      "number": "203",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "7",
+        "10",
+        "11"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "17",
+      "name": "Calculus III",
+      "prefix": "MATH",
+      "number": "265",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "18",
+      "name": "University Physics II",
+      "prefix": "PHYS",
+      "number": "252",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "10",
+        "11"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "19",
+      "name": "Professional Integrity in Engineering",
+      "prefix": "ENGR",
+      "number": "340",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "9"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "20",
+      "name": "Groundwater Monitoring and Remediation",
+      "prefix": "GEOE",
+      "number": "419",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "21",
+      "name": "Introduction to Business and Economic Statistics",
+      "prefix": "ECON",
+      "number": "210",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "22",
+      "name": "Petrophysics",
+      "prefix": "GEOE",
+      "number": "301",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "23",
+      "name": "Petrophysics Laboratory",
+      "prefix": "GEOE",
+      "number": "301L",
+      "credits": 1,
+      "term": 4,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "22"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "24",
+      "name": "Engineering Geology",
+      "prefix": "GEOE",
+      "number": "323",
+      "credits": 2,
+      "term": 4,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "25",
+      "name": "Thermodynamics",
+      "prefix": "ME",
+      "number": "341",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "10",
+        "11"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "26",
+      "name": "Fluid Mechanics",
+      "prefix": "ME",
+      "number": "306",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "7",
+        "11",
+        "17"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "27",
+      "name": "Soil Mechanics",
+      "prefix": "GEOE",
+      "number": "412",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "16",
+        "24"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "28",
+      "name": "Hydrogeology",
+      "prefix": "GEOE",
+      "number": "417",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "29",
+      "name": "Geoscience Lectures",
+      "prefix": "GEOL",
+      "number": "356",
+      "credits": 1,
+      "term": 5,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "30",
+      "name": "Petrology",
+      "prefix": "GEOL",
+      "number": "219",
+      "credits": 2,
+      "term": 5,
+      "prerequisites": [
+        "12"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "31",
+      "name": "Petrology Lab",
+      "prefix": "GEOL",
+      "number": "219L",
+      "credits": 1,
+      "term": 5,
+      "prerequisites": [
+        "12"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "30"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "32",
+      "name": "Cold Region Hydrologic Modeling",
+      "prefix": "GEOE",
+      "number": "421",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "33",
+      "name": "Structural Geology",
+      "prefix": "GEOL",
+      "number": "330",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "11",
+        "31"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "34",
+      "name": "Structural Geology Laboratory",
+      "prefix": "GEOL",
+      "number": "330L",
+      "credits": 1,
+      "term": 6,
+      "prerequisites": [
+        "11",
+        "31"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "33"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "35",
+      "name": "Sedimentology and Stratigraphy",
+      "prefix": "GEOL",
+      "number": "312",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "31"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "36",
+      "name": "Sedimentology and Stratigraphy Lab",
+      "prefix": "GEOL",
+      "number": "312L",
+      "credits": 1,
+      "term": 6,
+      "prerequisites": [
+        "31"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "35"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "37",
+      "name": "Geochemistry",
+      "prefix": "GEOE",
+      "number": "321",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "1",
+        "13"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "38",
+      "name": "Reclamation Engineering",
+      "prefix": "GEOE",
+      "number": "302",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "39",
+      "name": "Technical Elective I",
+      "prefix": "ELEC",
+      "number": "301",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "40",
+      "name": "Geomechanics",
+      "prefix": "GEOE",
+      "number": "455",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "24",
+        "27"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "41",
+      "name": "Geomechanics Laboratory",
+      "prefix": "GEOE",
+      "number": "455L",
+      "credits": 1,
+      "term": 7,
+      "prerequisites": [
+        "24"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "40"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "42",
+      "name": "Geological Engineering Design",
+      "prefix": "GEOE",
+      "number": "484",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "43",
+      "name": "Seminar",
+      "prefix": "GEOL",
+      "number": "421",
+      "credits": 1,
+      "term": 7,
+      "prerequisites": [
+        "35"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "44",
+      "name": "Technical Elective II",
+      "prefix": "ELEC",
+      "number": "401",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "45",
+      "name": "Geomaterials Stabilization",
+      "prefix": "GEOE",
+      "number": "456",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "27"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "46",
+      "name": "Geological Engineering Design",
+      "prefix": "GEOE",
+      "number": "485",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "42"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "47",
+      "name": "Seminar II",
+      "prefix": "GEOL",
+      "number": "422",
+      "credits": 1,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "43"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "48",
+      "name": "Reclamation Engineering",
+      "prefix": "GEOE",
+      "number": "302",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "49",
+      "name": "Foundation Engineering",
+      "prefix": "CE",
+      "number": "414",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "27"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "50",
+      "name": "Unsaturated Soil Mechanics",
+      "prefix": "GEOE",
+      "number": "454",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "24"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    }
+  ]
+}

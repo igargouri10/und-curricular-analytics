@@ -1,0 +1,1182 @@
+{
+  "id": "electrical-engineering-bs",
+  "institution": "University of North Dakota",
+  "curriculum": "School of Electrical Engineering and Computer Science",
+  "degreePlan": "Electrical Engineering",
+  "degreeType": "BS",
+  "systemType": "semester",
+  "cip": "12.3456",
+  "metrics": {
+    "totalCredits": 126,
+    "courseCount": 43,
+    "termCount": 8,
+    "maxCredits": 17,
+    "maxCreditsTerm": 3,
+    "minCredits": 15,
+    "minCreditsTerm": 6,
+    "averageCredits": 15.75,
+    "creditStdDev": 0.6614378277661477,
+    "curricularComplexity": null,
+    "blockingFactor": null,
+    "delayFactor": null
+  },
+  "longestPath": [
+    "3",
+    "9",
+    "15",
+    "21",
+    "25",
+    "34",
+    "39"
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Introduction to Electrical Engineering",
+      "prefix": "EE",
+      "number": "101",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "2",
+      "name": "College Composition I",
+      "prefix": "ENGL",
+      "number": "110",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "3",
+      "name": "Calculus I",
+      "prefix": "MATH",
+      "number": "165",
+      "credits": 4,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "4",
+      "name": "A&H or SS Elective",
+      "prefix": "ELEC",
+      "number": "101",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "5",
+      "name": "Fine Arts (A&H) Elective",
+      "prefix": "ELEC",
+      "number": "102",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "6",
+      "name": "Computer Science I",
+      "prefix": "CSCI",
+      "number": "160",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "7",
+      "name": "Digital Circuits",
+      "prefix": "EE",
+      "number": "111",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "8",
+      "name": "Digital Circuits Laboratory",
+      "prefix": "EE",
+      "number": "111L",
+      "credits": 1,
+      "term": 2,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "7"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "9",
+      "name": "Calculus II",
+      "prefix": "MATH",
+      "number": "166",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "10",
+      "name": "University Physics I",
+      "prefix": "PHYS",
+      "number": "251",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "11",
+      "name": "Electric Circuits I",
+      "prefix": "EE",
+      "number": "221",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "12",
+      "name": "Electric Circuits I Laboratory",
+      "prefix": "EE",
+      "number": "221L",
+      "credits": 1,
+      "term": 3,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "11"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "13",
+      "name": "Composition II: Writing for Public Audiences",
+      "prefix": "ENGL",
+      "number": "130",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "2"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "14",
+      "name": "Introduction to Linear Algebra",
+      "prefix": "MATH",
+      "number": "207",
+      "credits": 2,
+      "term": 3,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "15",
+      "name": "Calculus III",
+      "prefix": "MATH",
+      "number": "265",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "9"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "16",
+      "name": "University Physics II",
+      "prefix": "PHYS",
+      "number": "252",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "9",
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "17",
+      "name": "Embedded Systems",
+      "prefix": "EE",
+      "number": "211",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "6",
+        "7"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "18",
+      "name": "Electric Circuits II",
+      "prefix": "EE",
+      "number": "222",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "11"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "19",
+      "name": "Electric Circuits II Laboratory",
+      "prefix": "EE",
+      "number": "222L",
+      "credits": 1,
+      "term": 4,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "18"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "20",
+      "name": "Sophomore Design",
+      "prefix": "EE",
+      "number": "292",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "1",
+        "7",
+        "8"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "21",
+      "name": "Elementary Differential Equations",
+      "prefix": "MATH",
+      "number": "266",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "15"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "22",
+      "name": "Social Science Elective (SS)",
+      "prefix": "ELEC",
+      "number": "201",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "23",
+      "name": "Electronics I",
+      "prefix": "EE",
+      "number": "321",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "18"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "24",
+      "name": "Electronics Laboratory I",
+      "prefix": "EE",
+      "number": "321L",
+      "credits": 1,
+      "term": 5,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "23"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "25",
+      "name": "Electric and Magnetic Fields",
+      "prefix": "EE",
+      "number": "330",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "16",
+        "18",
+        "21"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "26",
+      "name": "Signals and Systems",
+      "prefix": "EE",
+      "number": "360",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "18",
+        "21"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "27",
+      "name": "Engineering Data Analysis",
+      "prefix": "EE",
+      "number": "385",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "11",
+        "18"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "28",
+      "name": "Engineering Economy",
+      "prefix": "ENGR",
+      "number": "460",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "29",
+      "name": "Electric Drives",
+      "prefix": "EE",
+      "number": "301",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "26"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "30",
+      "name": "Electronics II",
+      "prefix": "EE",
+      "number": "322",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "23",
+        "26"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "31",
+      "name": "Electromagnetic Waves",
+      "prefix": "EE",
+      "number": "331",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "25"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "32",
+      "name": "Fundamentals of Controls",
+      "prefix": "EE",
+      "number": "350",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "21",
+        "26"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "33",
+      "name": "Junior Design",
+      "prefix": "EE",
+      "number": "392",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "34",
+      "name": "Senior Design I",
+      "prefix": "EE",
+      "number": "492",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "23",
+        "24",
+        "25",
+        "26",
+        "33"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "35",
+      "name": "Technical Elective",
+      "prefix": "ELEC",
+      "number": "401",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "36",
+      "name": "Technical Elective",
+      "prefix": "ELEC",
+      "number": "402",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "37",
+      "name": "Humanities Elective (A&H)",
+      "prefix": "ELEC",
+      "number": "403",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "38",
+      "name": "Mathematics/Science Elective",
+      "prefix": "ELEC",
+      "number": "404",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "39",
+      "name": "Senior Design II",
+      "prefix": "EE",
+      "number": "493",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "34"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "40",
+      "name": "Technical Elective",
+      "prefix": "ELEC",
+      "number": "405",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "41",
+      "name": "Technical Elective",
+      "prefix": "ELEC",
+      "number": "406",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "42",
+      "name": "Technical Elective",
+      "prefix": "ELEC",
+      "number": "407",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "43",
+      "name": "Professional Integrity in Engineering",
+      "prefix": "ENGR",
+      "number": "340",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "13"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    }
+  ]
+}

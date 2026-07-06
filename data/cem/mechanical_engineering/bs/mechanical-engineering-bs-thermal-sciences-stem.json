@@ -1,0 +1,1258 @@
+{
+  "id": "mechanical-engineering-thermal-sciences-stem-bs",
+  "institution": "University of North Dakota",
+  "curriculum": "Mechanical Engineering",
+  "degreePlan": "Thermal Sciences Stem",
+  "degreeType": "BS",
+  "systemType": "semester",
+  "cip": "12.3456",
+  "metrics": {
+    "totalCredits": 128,
+    "courseCount": 44,
+    "termCount": 8,
+    "maxCredits": 17,
+    "maxCreditsTerm": 1,
+    "minCredits": 15,
+    "minCreditsTerm": 4,
+    "averageCredits": 16,
+    "creditStdDev": 0.8660254037844386,
+    "curricularComplexity": null,
+    "blockingFactor": null,
+    "delayFactor": null
+  },
+  "longestPath": [
+    "1",
+    "7",
+    "13",
+    "22",
+    "32",
+    "36",
+    "40"
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Calculus 1",
+      "prefix": "MATH",
+      "number": "165",
+      "credits": 4,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "2",
+      "name": "General Chemistry I",
+      "prefix": "CHEM",
+      "number": "121",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "3",
+      "name": "General Chemistry I Laboratory",
+      "prefix": "CHEM",
+      "number": "121L",
+      "credits": 1,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "2"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "4",
+      "name": "College Composition I",
+      "prefix": "ENGL",
+      "number": "110",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "5",
+      "name": "Introduction to Mechanical Engineering",
+      "prefix": "ME",
+      "number": "101",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "6",
+      "name": "Fine Arts Elective",
+      "prefix": "FINE",
+      "number": "101",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "7",
+      "name": "Calculus II",
+      "prefix": "MATH",
+      "number": "166",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "8",
+      "name": "Composition II: Writing for Public Audiences",
+      "prefix": "ENGL",
+      "number": "130",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "9",
+      "name": "Computer Applications in Engineering",
+      "prefix": "ENGR",
+      "number": "200",
+      "credits": 2,
+      "term": 2,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "10",
+      "name": "University Physics I",
+      "prefix": "PHYS",
+      "number": "251",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "11",
+      "name": "Humanities Elective 1",
+      "prefix": "HUM",
+      "number": "201",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "12",
+      "name": "Student Design",
+      "prefix": "ME",
+      "number": "201",
+      "credits": 2,
+      "term": 3,
+      "prerequisites": [
+        "5",
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "14"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "13",
+      "name": "Calculus III",
+      "prefix": "MATH",
+      "number": "265",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "7"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "14",
+      "name": "Statics",
+      "prefix": "ENGR",
+      "number": "201",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "15",
+      "name": "University Physics II",
+      "prefix": "PHYS",
+      "number": "252",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "7",
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "16",
+      "name": "Thermodynamics",
+      "prefix": "ME",
+      "number": "341",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "7",
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "17",
+      "name": "Dynamics",
+      "prefix": "ENGR",
+      "number": "202",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "7",
+        "10",
+        "14"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "18",
+      "name": "Fundamentals of Electrical Engineering",
+      "prefix": "ENGR",
+      "number": "206",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "19",
+      "name": "Mechanics of Materials",
+      "prefix": "ENGR",
+      "number": "203",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "7",
+        "10",
+        "14"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "20",
+      "name": "Humanities Elective 2",
+      "prefix": "HUM",
+      "number": "202",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "21",
+      "name": "Elementary Differential Equations",
+      "prefix": "MATH",
+      "number": "266",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "13"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "22",
+      "name": "Fluid Mechanics",
+      "prefix": "ME",
+      "number": "306",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "10",
+        "13",
+        "14"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "23",
+      "name": "Materials Science",
+      "prefix": "ME",
+      "number": "301",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "2",
+        "3",
+        "15"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "24",
+      "name": "Engineering Economy",
+      "prefix": "ENGR",
+      "number": "460",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "25",
+      "name": "Control Systems",
+      "prefix": "ME",
+      "number": "324",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "9",
+        "12",
+        "14",
+        "17",
+        "21"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "26",
+      "name": "Intermediate Thermodynamics",
+      "prefix": "ME",
+      "number": "342",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "16"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "27",
+      "name": "Applied Statistical Methods",
+      "prefix": "MATH",
+      "number": "321",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "7"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "28",
+      "name": "Machine Component Design",
+      "prefix": "ME",
+      "number": "323",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "5",
+        "9",
+        "12",
+        "14",
+        "19"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "29",
+      "name": "Machine Component Design Laboratory",
+      "prefix": "ME",
+      "number": "323L",
+      "credits": 1,
+      "term": 6,
+      "prerequisites": [
+        "5",
+        "9",
+        "12",
+        "14",
+        "19"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "28"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "30",
+      "name": "Manufacturing Processes",
+      "prefix": "ME",
+      "number": "418",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "19",
+        "23"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "31",
+      "name": "Manufacturing Processes Laboratory",
+      "prefix": "ME",
+      "number": "418L",
+      "credits": 1,
+      "term": 6,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "30"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "32",
+      "name": "Fundamentals of Heat and Mass Transfer",
+      "prefix": "ME",
+      "number": "474",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "16",
+        "22",
+        "21"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "33",
+      "name": "Gas Turbines",
+      "prefix": "ME",
+      "number": "446",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "16"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "34",
+      "name": "Mechanical Engineering Seminar",
+      "prefix": "ME",
+      "number": "480",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "8",
+        "16",
+        "22",
+        "23",
+        "24",
+        "28",
+        "29"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "35",
+      "name": "Mechanical Measurements Laboratory",
+      "prefix": "ME",
+      "number": "483",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "8",
+        "18",
+        "28",
+        "29",
+        "32"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "36",
+      "name": "Engineering Design 1",
+      "prefix": "ME",
+      "number": "487",
+      "credits": 2,
+      "term": 7,
+      "prerequisites": [
+        "23",
+        "24",
+        "28",
+        "29",
+        "32"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "34"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "37",
+      "name": "Humanities Elective 2",
+      "prefix": "HUM",
+      "number": "202",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "38",
+      "name": "Internal Combustion Engines",
+      "prefix": "ME",
+      "number": "449",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "16"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "39",
+      "name": "Heating and Air Conditioning",
+      "prefix": "Me",
+      "number": "451",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "16",
+        "22"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "40",
+      "name": "Engineering Design 2",
+      "prefix": "ME",
+      "number": "488",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "36"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "41",
+      "name": "Professional Integrity in Engineering",
+      "prefix": "ENGR",
+      "number": "340",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "8"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "42",
+      "name": "Computational Fluid Dynamics",
+      "prefix": "ME",
+      "number": "464",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "16",
+        "21",
+        "22"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "43",
+      "name": "Aerodynamics",
+      "prefix": "ME",
+      "number": "466",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "16",
+        "22"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "44",
+      "name": "Intermediate Fluid Mechanics",
+      "prefix": "ME",
+      "number": "476",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "16",
+        "21",
+        "22"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    }
+  ]
+}

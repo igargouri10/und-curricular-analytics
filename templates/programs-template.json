@@ -1,0 +1,20 @@
+[
+  {
+    "id": "geology-bs",
+    "name": "Geology BS",
+    "college": "College of Engineering and Mines",
+    "department": "Geology and Geological Engineering",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/geology-bs.json"
+  },
+  {
+    "id": "new-program-id",
+    "name": "New Program Name",
+    "college": "College Name",
+    "department": "Department Name",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/new-program-id.json"
+  }
+]

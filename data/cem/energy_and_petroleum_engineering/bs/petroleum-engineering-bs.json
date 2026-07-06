@@ -1,0 +1,1243 @@
+{
+  "id": "petroleum-engineering-petroleum-engineering-bs",
+  "institution": "University of North Dakota",
+  "curriculum": "Petroleum Engineering",
+  "degreePlan": "Petroleum Engineering",
+  "degreeType": "BS",
+  "systemType": "semester",
+  "cip": "12.3456",
+  "metrics": {
+    "totalCredits": 129,
+    "courseCount": 45,
+    "termCount": 8,
+    "maxCredits": 18,
+    "maxCreditsTerm": 1,
+    "minCredits": 15,
+    "minCreditsTerm": 5,
+    "averageCredits": 16.125,
+    "creditStdDev": 1.0532687216470449,
+    "curricularComplexity": null,
+    "blockingFactor": null,
+    "delayFactor": null
+  },
+  "longestPath": [
+    "6",
+    "9",
+    "16",
+    "19",
+    "26",
+    "35",
+    "40"
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Earth Dynamics",
+      "prefix": "GEOE",
+      "number": "203",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "2",
+      "name": "Earth Dynamics Laboratory",
+      "prefix": "GEOE",
+      "number": "203L",
+      "credits": 1,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [
+        "1"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "3",
+      "name": "General Chemistry I ((ES = Q))",
+      "prefix": "CHEM",
+      "number": "121",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "4",
+      "name": "General Chemistry I Laboratory",
+      "prefix": "CHEM",
+      "number": "121L",
+      "credits": 1,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "5",
+      "name": "College Composition I",
+      "prefix": "ENGL",
+      "number": "110",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "6",
+      "name": "Calculus I",
+      "prefix": "MATH",
+      "number": "165",
+      "credits": 4,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "7",
+      "name": "Essential Studies Arts & Humanities Elective",
+      "prefix": "ES",
+      "number": "101",
+      "credits": 3,
+      "term": 1,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "8",
+      "name": "Introduction to Petroleum Engineering",
+      "prefix": "PTRE",
+      "number": "201",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "9",
+      "name": "Calculus II",
+      "prefix": "MATH",
+      "number": "166",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "6"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "10",
+      "name": "University Physics I",
+      "prefix": "PHYS",
+      "number": "251",
+      "credits": 4,
+      "term": 2,
+      "prerequisites": [
+        "6"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "11",
+      "name": "General Chemistry II",
+      "prefix": "CHEM",
+      "number": "122",
+      "credits": 3,
+      "term": 2,
+      "prerequisites": [
+        "3"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "12",
+      "name": "General Chemistry II Laboratory",
+      "prefix": "CHEM",
+      "number": "122L",
+      "credits": 1,
+      "term": 2,
+      "prerequisites": [
+        "3",
+        "4"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [
+        "11"
+      ],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "13",
+      "name": "Computer Applications in Engineering",
+      "prefix": "ENGR",
+      "number": "200",
+      "credits": 2,
+      "term": 2,
+      "prerequisites": [
+        "6"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "14",
+      "name": "Statics",
+      "prefix": "ENGR",
+      "number": "201",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "6"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "15",
+      "name": "Reservoir Rock Properties",
+      "prefix": "PTRE",
+      "number": "301",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "16",
+      "name": "Calculus III",
+      "prefix": "MATH",
+      "number": "265",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "9"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "17",
+      "name": "University Physics II",
+      "prefix": "PHYS",
+      "number": "252",
+      "credits": 4,
+      "term": 3,
+      "prerequisites": [
+        "9",
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "18",
+      "name": "Thermodynamics",
+      "prefix": "ME",
+      "number": "341",
+      "credits": 3,
+      "term": 3,
+      "prerequisites": [
+        "9",
+        "10"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "19",
+      "name": "Fluid Mechanics",
+      "prefix": "ME",
+      "number": "306",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "10",
+        "14",
+        "16"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "20",
+      "name": "Petroleum Fluid Properties",
+      "prefix": "PTRE",
+      "number": "311",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "11"
+      ],
+      "corequisites": [
+        "18"
+      ],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "21",
+      "name": "Mechanics of Materials",
+      "prefix": "ENGR",
+      "number": "203",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "9",
+        "10",
+        "14"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "22",
+      "name": "Petroleum Engineering Laboratory I",
+      "prefix": "PTRE",
+      "number": "361",
+      "credits": 1,
+      "term": 4,
+      "prerequisites": [
+        "15"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "23",
+      "name": "Petroleum Geology",
+      "prefix": "GEOL",
+      "number": "407",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "1"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "24",
+      "name": "Elementary Differential Equations",
+      "prefix": "MATH",
+      "number": "266",
+      "credits": 3,
+      "term": 4,
+      "prerequisites": [
+        "16"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "25",
+      "name": "Well Logging",
+      "prefix": "PTRE",
+      "number": "401",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "15"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "26",
+      "name": "Reservoir Engineering",
+      "prefix": "PTRE",
+      "number": "431",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "19",
+        "20"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "27",
+      "name": "Drilling Engineering",
+      "prefix": "PTRE",
+      "number": "411",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "8"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "28",
+      "name": "Essential Studies Arts & Humanities Elective",
+      "prefix": "ES",
+      "number": "301",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "29",
+      "name": "Applied Statistical Methods",
+      "prefix": "MATH",
+      "number": "321",
+      "credits": 3,
+      "term": 5,
+      "prerequisites": [
+        "9"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "30",
+      "name": "Advanced Drilling Engineering",
+      "prefix": "PTRE",
+      "number": "451",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "27"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "31",
+      "name": "Well Testing",
+      "prefix": "PTRE",
+      "number": "445",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "24",
+        "26"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "32",
+      "name": "Technical Elective",
+      "prefix": "ELEC",
+      "number": "301",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "33",
+      "name": "Composition II: Writing for Public Audiences",
+      "prefix": "ENGL",
+      "number": "130",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [
+        "5"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "34",
+      "name": "Essential Studies Social Science Elective",
+      "prefix": "ES",
+      "number": "302",
+      "credits": 3,
+      "term": 6,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "35",
+      "name": "Production Engineering",
+      "prefix": "PTRE",
+      "number": "421",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "19",
+        "26"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "36",
+      "name": "Petroleum Geomechanics",
+      "prefix": "PTRE",
+      "number": "465",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "27"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "37",
+      "name": "Numerical Reservoir Simulation",
+      "prefix": "PTRE",
+      "number": "471",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "24",
+        "26"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "38",
+      "name": "Research Design ((ES = O))",
+      "prefix": "PTRE",
+      "number": "484",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [
+        "23",
+        "25"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "39",
+      "name": "Petroleum Eng. Economy and Law ((ES = SS))",
+      "prefix": "PTRE",
+      "number": "405",
+      "credits": 3,
+      "term": 7,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "40",
+      "name": "Senior Design ((ES = A & C))",
+      "prefix": "PTRE",
+      "number": "485",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "30",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "41",
+      "name": "Well Completions",
+      "prefix": "PTRE",
+      "number": "475",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [
+        "35"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "42",
+      "name": "Petroleum Engineering Laboratory II",
+      "prefix": "PTRE",
+      "number": "462",
+      "credits": 1,
+      "term": 8,
+      "prerequisites": [
+        "35",
+        "36"
+      ],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "43",
+      "name": "Essential Studies Arts & Humanities Elective",
+      "prefix": "ES",
+      "number": "401",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "44",
+      "name": "Ethics Elective",
+      "prefix": "ELEC",
+      "number": "401",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    },
+    {
+      "id": "45",
+      "name": "Technical Elective",
+      "prefix": "ELEC",
+      "number": "402",
+      "credits": 3,
+      "term": 8,
+      "prerequisites": [],
+      "corequisites": [],
+      "strictCorequisites": [],
+      "delay": null,
+      "blocking": null,
+      "complexity": null,
+      "dfwRate": null,
+      "waitlistLength": null,
+      "termsOfferedPerYear": null,
+      "offeredTerms": [],
+      "equityGaps": {
+        "firstGen": false,
+        "gender": false,
+        "major": false,
+        "urm": false,
+        "transfer": false
+      }
+    }
+  ]
+}

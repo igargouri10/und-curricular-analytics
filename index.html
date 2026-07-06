@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UND Curricular Paths</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="graph-shell" aria-label="Curricular path graph">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">University of North Dakota</p>
+            <h1 id="program-title">Curricular Path</h1>
+          </div>
+          <div class="program-picker" aria-label="Program filters">
+            <label for="college-select">College</label>
+            <select id="college-select"></select>
+            <label for="department-select">Department</label>
+            <select id="department-select"></select>
+            <label for="degree-level-select">Degree level</label>
+            <select id="degree-level-select"></select>
+            <label for="program-select">Degree/program</label>
+            <select id="program-select"></select>
+          </div>
+        </header>
+        <div class="graph-viewport" id="graph-viewport">
+          <svg id="edge-layer" class="edge-layer" aria-hidden="true"></svg>
+          <div id="terms" class="terms"></div>
+          <aside id="course-popover" class="course-popover" aria-live="polite" hidden></aside>
+        </div>
+      </section>
+      <aside class="sidebar" aria-label="Program details">
+        <h2 id="sidebar-title">Program</h2>
+        <div class="metric-grid" id="metric-grid"></div>
+        <section>
+          <h3>Key</h3>
+          <ul class="legend">
+            <li><span class="legend-dot prereq"></span> Prerequisite</li>
+            <li><span class="legend-dot all-prereq"></span> All prerequisites</li>
+            <li><span class="legend-dot blocked"></span> Directly blocked</li>
+            <li><span class="legend-dot all-blocked"></span> All blocked</li>
+            <li><span class="legend-dot unavailable"></span> Course not offered in selected term</li>
+            <li><span class="legend-dot offered-3"></span> Offered year-round</li>
+            <li><span class="legend-dot offered-2"></span> Offered twice a year</li>
+            <li><span class="legend-dot offered-1"></span> Offered once a year</li>
+            <li><span class="legend-line coreq"></span> Corequisite</li>
+            <li><span class="legend-line strict"></span> Strict corequisite</li>
+            <li><span class="legend-line redundant"></span> Redundant requisite</li>
+            <li><span class="legend-line longest"></span> Longest path</li>
+            <li><span class="legend-line high-dfw"></span> Prerequisite has high DFW</li>
+            <li><span class="legend-badge">WL</span> Long waitlist</li>
+            <li><span class="legend-badge warning">!</span> Equity gap</li>
+          </ul>
+        </section>
+        <details class="options-panel" open>
+          <summary>Options</summary>
+          <div class="option-group">
+            <label for="course-number-mode">Course node number</label>
+            <select id="course-number-mode" data-option="courseNumberMode">
+              <option value="credits">Units</option>
+              <option value="complexity">Complexity</option>
+              <option value="dfwRate">DFW rate</option>
+              <option value="waitlistLength">Waitlist length</option>
+            </select>
+          </div>
+          <div class="option-grid">
+            <label>
+              <span>Minimum DFW considered high for LD courses (%)</span>
+              <input type="number" min="0" max="100" step="1" value="10" data-option="lowDivisionDfwThreshold" />
+            </label>
+            <label>
+              <span>Minimum DFW considered high for UD courses (%)</span>
+              <input type="number" min="0" max="100" step="1" value="10" data-option="upperDivisionDfwThreshold" />
+            </label>
+          </div>
+          <div class="option-group">
+            <label for="node-outline-color">Course node outline color</label>
+            <select id="node-outline-color" data-option="nodeOutlineColor">
+              <option value="none">None</option>
+              <option value="highDfwRed">Flag high DFW as red</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="node-outline-thickness">Course node outline thickness</label>
+            <select id="node-outline-thickness" data-option="nodeOutlineThickness">
+              <option value="none">None</option>
+              <option value="highDfwThicker">High DFW is thicker</option>
+              <option value="highDfwThinner">High DFW is thinner</option>
+              <option value="flagHighDfwThick">Flag high DFW as thick</option>
+              <option value="moreUnitsThicker">More units is thicker</option>
+              <option value="longerWaitlistThicker">Longer waitlist is thicker</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="line-thickness">Prereq line thickness</label>
+            <select id="line-thickness" data-option="lineThickness">
+              <option value="none">None</option>
+              <option value="highDfwThicker">High DFW is thicker</option>
+              <option value="highDfwThinner">High DFW is thinner</option>
+              <option value="flagHighDfwThick">Flag high DFW as thick</option>
+              <option value="moreUnitsThicker">More units is thicker</option>
+              <option value="longerWaitlistThicker">Longer waitlist is thicker</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="line-color">Prereq line color</label>
+            <select id="line-color" data-option="lineColor">
+              <option value="none">None</option>
+              <option value="highDfwRed">Flag high DFW as red</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="line-pattern">Prereq line pattern</label>
+            <select id="line-pattern" data-option="linePattern">
+              <option value="none">None</option>
+              <option value="highDfwDashed">Flag high DFW as dashed line</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="complexity-formula">Complexity formula</label>
+            <select id="complexity-formula" data-option="complexityFormula">
+              <option value="curricularAnalytics">Same as Curricular Analytics</option>
+              <option value="complexityTimesDfw">Multiply course complexity by DFW rate</option>
+              <option value="complexityTimesDfwPlusOne">Multiply course complexity by (DFW rate + 1)</option>
+              <option value="blockingTimesDfwPlusOne">Multiply blocking factors by (DFW rate + 1)</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="node-shape">Course node shape</label>
+            <select id="node-shape" data-option="nodeShape">
+              <option value="none">Nothing</option>
+              <option value="termsOffered">Number of terms offered per year</option>
+            </select>
+          </div>
+          <label class="check-row"><input type="checkbox" checked data-option="showWaitlistIcon" /> Show an icon on courses with a long waitlist.</label>
+          <label class="check-row"><input type="checkbox" checked data-option="showFirstGenEquityIcon" /> Show a warning icon on courses with first-gen equity gap.</label>
+          <label class="check-row"><input type="checkbox" checked data-option="showGenderEquityIcon" /> Show a warning icon on courses with gender equity gap.</label>
+          <label class="check-row"><input type="checkbox" checked data-option="showMajorEquityIcon" /> Show a warning icon on courses with major equity gap.</label>
+          <label class="check-row"><input type="checkbox" checked data-option="showUrmEquityIcon" /> Show a warning icon on courses with URM equity gap.</label>
+          <label class="check-row"><input type="checkbox" data-option="showTransferEquityIcon" /> Show a warning icon on courses with transfer equity gap.</label>
+          <div class="option-grid">
+            <label>
+              <span>Minimum waitlist length for warning</span>
+              <input type="number" min="0" step="1" value="10" data-option="waitlistThreshold" />
+            </label>
+          </div>
+          <div class="option-group">
+            <label for="redundant-requisites">Show redundant requisites as</label>
+            <select id="redundant-requisites" data-option="redundantRequisites">
+              <option value="dashed">Dashed line</option>
+              <option value="normal">Normal line</option>
+              <option value="hidden">Hidden line</option>
+            </select>
+          </div>
+          <label class="check-row"><input type="checkbox" checked data-option="highlightUnavailableTerms" /> Highlight the courses in terms that they are not offered in.</label>
+        </details>
+        <section>
+          <h3>Longest Path</h3>
+          <ol id="longest-path" class="path-list"></ol>
+        </section>
+        <section>
+          <h3>Course Details</h3>
+          <div id="course-details" class="course-details">
+            Select a course node to inspect prerequisites and metrics.
+          </div>
+        </section>
+      </aside>
+    </main>
+    <script src="src/app.js"></script>
+  </body>
+</html>

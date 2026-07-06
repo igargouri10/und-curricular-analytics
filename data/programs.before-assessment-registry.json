@@ -1,0 +1,56 @@
+[
+  {
+    "id": "geology-bs",
+    "name": "Geology BS",
+    "college": "College of Engineering and Mines",
+    "department": "Geology and Geological Engineering",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/geology-bs.json"
+  },
+  {
+    "id": "mechanical-engineering-bs-manufacturing-and-materials-stem",
+    "name": "Mechanical Engineering BS - Manufacturing and Materials Stem",
+    "college": "College of Engineering and Mines",
+    "department": "Mechanical Engineering",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/mechanical-engineering-bs-manufacturing-and-materials-stem.json"
+  },
+  {
+    "id": "mechanical-engineering-bs-thermal-sciences-stem",
+    "name": "Mechanical Engineering BS - Thermal Sciences Stem",
+    "college": "College of Engineering and Mines",
+    "department": "Mechanical Engineering",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/mechanical-engineering-bs-thermal-sciences-stem.json"
+  },
+  {
+    "id": "mechanical-engineering-bs-mechanical-design-stem",
+    "name": "Mechanical Engineering BS - Mechanical Design Stem",
+    "college": "College of Engineering and Mines",
+    "department": "Mechanical Engineering",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/mechanical-engineering-bs-mechanical-design-stem.json"
+  },
+  {
+    "id": "petroleum-engineering-bs",
+    "name": "Petroleum Engineering BS",
+    "college": "College of Engineering and Mines",
+    "department": "Petroleum Engineering",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/petroleum-engineering-bs.json"
+  },
+    {
+    "id": "school-of-electrical-engineering-and-computer-science-electrical-engineering-with-computer-science-focus-bs",
+    "name": "Electrical Engineering with Computer Science Focus BS",
+    "college": "College of Engineering and Mines",
+    "department": "School of Electrical Engineering and Computer Science",
+    "degreeLevel": "Bachelor of Science",
+    "degreeType": "BS",
+    "path": "data/school-of-electrical-engineering-and-computer-science-electrical-engineering-with-computer-science-focus-bs.json"
+  }
+]

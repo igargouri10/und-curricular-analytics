@@ -1,94 +1,90 @@
-# UND Curricular Paths Prototype
+# UND Curricular Analytics
 
-This is a local, dependency-free prototype for a UCSD-style dynamic curricular path viewer for the University of North Dakota.
+A dependency-free browser prototype for visualizing University of North Dakota degree plans, prerequisites, term sequencing, and program metrics.
 
-The app reads program JSON files from `data/`, lets users choose College -> Department -> Degree level -> Degree/program, renders term columns, course nodes, prerequisite/corequisite edges, dynamic hover highlighting, visual overlays, and a metrics/options sidebar.
+The app uses JSON program files in `data/` and renders a course flow graph with term columns, course nodes, prerequisite/corequisite edges, hover details, and metric overlays.
 
-## Current Program
+## What this project does
 
-- University of North Dakota
-- Geology, BS
-- 125 credits
-- 49 courses
-- 8 semesters
+- Loads a hierarchical program registry from `data/programs.json`
+- Lets users filter by College, Department, Degree level, and program
+- Renders term-by-term course sequencing for a selected degree plan
+- Draws prerequisite and corequisite relationships as graph edges
+- Highlights blocked courses, availability, DFW/waitlist risk, and equity-gap indicators
+- Supports optional course metadata overlays from CSV-derived JSON
 
-## Data Flow
+## Example data
 
-The recommended long-term workflow is:
+The prototype includes UND program data in `data/`, including a sample Geology BS plan and a registry of programs across colleges and departments.
 
-1. Export `Curriculum.csv` and `Degree Plan.csv` from your Julia/CurricularAnalytics process.
-2. Optionally create a course-details CSV for DFW, waitlist, course availability, and equity-gap overlays.
-3. Convert the CSVs into a normalized JSON file in `data/`.
-4. Add the JSON file to `data/programs.json`.
-5. Run or publish the web app.
+## Project structure
 
-The current prototype includes the converted Geology BS data directly in `data/geology-bs.json`.
+- `index.html` — app shell, program filters, and UI layout
+- `src/app.js` — graph renderer, interaction logic, and visualization options
+- `src/styles.css` — layout, graph, and sidebar styling
+- `data/programs.json` — hierarchical program registry
+- `data/*.json` — degree plan and course metadata files
+- `scripts/serve.mjs` — lightweight static file server for local preview
+- `scripts/convert-csv-to-json.mjs` — CSV-to-JSON conversion script
+- `templates/course-details-template.csv` — optional course metadata template
+- `templates/programs-template.json` — sample programs registry format
+- `docs/LOCAL_SETUP.md` — local usage instructions
+- `docs/ADDING_PROGRAMS.md` — guidance for adding new program data
+- `docs/DATA_SCHEMA.md` — JSON schema and data expectations
 
-## Project Map
+## Local preview
 
-- `index.html` - app shell and sidebar controls
-- `src/app.js` - graph renderer, hover interactions, and visualization options
-- `src/styles.css` - graph/sidebar styling
-- `data/programs.json` - hierarchical registry of colleges, departments, degree levels, and degree programs
-- `data/geology-bs.json` - sample converted UND Geology BS program
-- `scripts/serve.mjs` - local static server
-- `scripts/convert-csv-to-json.mjs` - CSV-to-JSON converter
-- `templates/course-details-template.csv` - optional overlay metadata template
-- `templates/programs-template.json` - example program registry
-- `docs/LOCAL_SETUP.md` - local setup commands
-- `docs/ADDING_PROGRAMS.md` - workflow for adding new degrees
-- `docs/DATA_SCHEMA.md` - JSON schema used by the app
-
-## Local Preview
-
-Run the static server with the bundled Node runtime:
+From the project root, run:
 
 ```powershell
-& 'C:\Users\ismail.gargouri\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe' scripts\serve.mjs
+node scripts/serve.mjs
 ```
 
-Then open:
+Then open the app in your browser at:
 
 ```text
 http://127.0.0.1:4173
 ```
 
-## Converting CSV Exports
+If `node` is not on your PATH, use your local Node installation path instead.
 
-The converter accepts either a degree-plan CSV by itself, or a curriculum CSV plus a degree-plan CSV. A degree-plan CSV is enough when it already contains all course rows plus the `Term` column.
+## Converting CSV exports
 
-Degree-plan only:
+The converter accepts either:
 
-```powershell
-& 'C:\Users\ismail.gargouri\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe' scripts\convert-csv-to-json.mjs `
-  'C:\Users\ismail.gargouri\Downloads\Computer_Science_BS_Degree_Plan(in).csv' `
-  data\computer-science-bs.json
-```
+- a degree-plan CSV by itself, or
+- a curriculum CSV plus a degree-plan CSV.
 
-Without course details:
+A standalone degree-plan CSV is sufficient when it already contains all course rows and a `Term` column.
 
-```powershell
-& 'C:\Users\ismail.gargouri\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe' scripts\convert-csv-to-json.mjs `
-  'C:\Users\ismail.gargouri\Downloads\Geology BS - Curriculum.csv' `
-  'C:\Users\ismail.gargouri\Downloads\Geology BS - Degree Plan.csv' `
-  data\geology-bs.generated.json
-```
-
-With course details:
+### Degree-plan only
 
 ```powershell
-& 'C:\Users\ismail.gargouri\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe' scripts\convert-csv-to-json.mjs `
-  'C:\Users\ismail.gargouri\Downloads\Geology BS - Curriculum.csv' `
-  'C:\Users\ismail.gargouri\Downloads\Geology BS - Degree Plan.csv' `
-  templates\course-details-template.csv `
-  data\geology-bs.generated.json
+node scripts/convert-csv-to-json.mjs "path\to\Degree Plan.csv" data\output-program.json
 ```
 
-If no output path is provided, the JSON is printed to the terminal.
+### Curriculum + degree-plan
 
-## Next Steps
+```powershell
+node scripts/convert-csv-to-json.mjs "path\to\Curriculum.csv" "path\to\Degree Plan.csv" data\output-program.json
+```
 
-- Replace the dependency-free renderer with a React/TypeScript app once Node/npm are available.
-- Add program selection for multiple UND degree plans.
-- Connect real DFW, waitlist, offering frequency, and equity-gap datasets.
-- Add publication packaging once the hosting target is selected.
+### With course details overlay
+
+```powershell
+node scripts/convert-csv-to-json.mjs "path\to\Curriculum.csv" "path\to\Degree Plan.csv" templates\course-details-template.csv data\output-program.json
+```
+
+If no output path is specified, the converter prints JSON to the terminal.
+
+## Recommended workflow
+
+1. Export curriculum and degree plan data from CurricularAnalytics.
+2. Optionally generate course metadata for DFW, waitlist, offerings, and equity gaps.
+3. Convert the source CSVs into normalized JSON with `scripts/convert-csv-to-json.mjs`.
+4. Add the resulting JSON program file to `data/programs.json`.
+5. Open the app and choose the new program from the filters.
+
+## Suggested repository description
+
+UND Curricular Analytics — dependency-free web prototype for visualizing UND degree plans, prerequisites, term sequencing, and program metrics from converted CSV/JSON curriculum data.

@@ -25,6 +25,18 @@
             <select id="program-select"></select>
           </div>
         </header>
+        <div class="plan-bar" id="plan-bar" hidden>
+          <nav class="year-nav" id="year-nav" aria-label="Years in the plan"></nav>
+          <p class="plan-note" id="plan-note"></p>
+          <div class="plan-actions">
+            <button type="button" class="plan-reset" id="plan-reset" aria-label="Reset to the published plan" hidden>Reset</button>
+            <button type="button" class="plan-undo" id="plan-undo" aria-disabled="true" aria-label="Undo">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5 4 9l4 4M4 9h10a5 5 0 0 1 0 10h-3" /></svg>
+              <span class="plan-undo-label" aria-hidden="true"><span id="plan-undo-text"></span></span>
+            </button>
+          </div>
+          <p class="sr-only" id="plan-status" role="status"></p>
+        </div>
         <div class="graph-viewport" id="graph-viewport">
           <svg id="edge-layer" class="edge-layer" aria-hidden="true"></svg>
           <div id="terms" class="terms"></div>
@@ -52,6 +64,7 @@
             <li><span class="legend-line high-dfw"></span> Prerequisite has high DFW</li>
             <li><span class="legend-badge">WL</span> Long waitlist</li>
             <li><span class="legend-badge warning">!</span> Equity gap</li>
+            <li><span class="legend-badge order">PR</span> What-if: prerequisite not in an earlier term</li>
           </ul>
         </section>
         <details class="options-panel" open>
@@ -63,6 +76,15 @@
               <option value="complexity">Complexity</option>
               <option value="dfwRate">DFW rate</option>
               <option value="waitlistLength">Waitlist length</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="course-sort">Sort courses in each term by</label>
+            <select id="course-sort" data-option="courseSort">
+              <option value="plan">Plan order</option>
+              <option value="credits">Units, most first</option>
+              <option value="complexity">Complexity, highest first</option>
+              <option value="dfwRate">DFW rate, highest first</option>
             </select>
           </div>
           <div class="option-grid">
@@ -168,6 +190,8 @@
         </section>
       </aside>
     </main>
+    <script src="src/what-if.js"></script>
+    <script src="src/motion.js"></script>
     <script src="src/app.js"></script>
   </body>
 </html>

@@ -11,6 +11,8 @@ The app uses JSON program files in `data/` and renders a course flow graph with 
 - Renders term-by-term course sequencing for a selected degree plan
 - Draws prerequisite and corequisite relationships as graph edges
 - Highlights blocked courses, availability, DFW/waitlist risk, and equity-gap indicators
+- Lets you try a what-if plan: drag a course to another term (hold first on a touch screen), or focus it and press Alt with an arrow key. Undo and Reset bring it back. Nothing is saved, and the program metrics stay those of the published plan
+- Sorts the courses inside each term by units, complexity or DFW rate
 - Supports optional course metadata overlays from CSV-derived JSON
 
 ## Example data
@@ -21,9 +23,12 @@ The prototype includes UND program data in `data/`, including a sample Geology B
 
 - `index.html` — app shell, program filters, and UI layout
 - `src/app.js` — graph renderer, interaction logic, and visualization options
+- `src/what-if.js` — what-if plan logic (moves, sorting, prerequisite order), without any page code
+- `src/motion.js` — small animation helpers; all of them respect the reduced-motion setting
 - `src/styles.css` — layout, graph, and sidebar styling
 - `data/programs.json` — hierarchical program registry
 - `data/*.json` — degree plan and course metadata files
+- `tests/` — unit tests, run with `node --test tests/`
 - `scripts/serve.mjs` — lightweight static file server for local preview
 - `scripts/convert-csv-to-json.mjs` — CSV-to-JSON conversion script
 - `templates/course-details-template.csv` — optional course metadata template
